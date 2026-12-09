@@ -1,3 +1,6 @@
+﻿# Exam_Ease
+Exam Ease simplifies exam preparation and management for students and educators. Organize study schedules, practice with timed mock tests, centralize notes, and track performance analytics—all in one stress-free workspace.
+
 # ExamEase - Online Examination & Evaluation System (100% Pure Java Swing + SQLite)
 
 A complete desktop application built exclusively with **Java 17+, Java Swing, Java2D charts, and SQLite JDBC** — no Node.js, no browser, no Maven/Gradle, and no external UI frameworks required.
@@ -47,3 +50,4 @@ java -cp "bin:lib/sqlite-jdbc-3.46.1.3.jar" Main
 - **Admin:** `admin@example.com`
 - **Teacher:** `teacher@example.com` (also `rahul.mehta@examease.edu`, `sneha.kulkarni@examease.edu`)
 - **Student:** `student@example.com` (also `aarav.sharma@student.edu`, `isha.patel@student.edu`, `rohan.desai@student.edu`, `ananya.iyer@student.edu`)
+
